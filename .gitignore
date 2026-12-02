@@ -3,3 +3,6 @@ untitled.har
 games/
 __pycache__/
 *.pyc
+tray_settings.json
+.client_cache.json
+quest_tray.log*
